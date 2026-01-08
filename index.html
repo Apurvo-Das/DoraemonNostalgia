@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doraemon Nostalgia | Home</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Doraemon Nostalgia</h1>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="songs.html">Songs</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="characters.html">Characters</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Relive Your Childhood</h2>
+        <p>Step back into the world of Doraemon and friends.</p>
+        <button class="btn-primary">Explore Now</button>
+    </section>
+
+    <!-- Image Carousel -->
+    <section class="carousel-section">
+        <h2 class="carousel-title">Childhood Memories</h2>
+
+        <div class="carousel">
+            <button class="carousel-btn prev">&#10094;</button>
+
+            <div class="carousel-track">
+                <img src="assets/images/1.jpg" class="carousel-img" alt="Doraemon Friends">
+                <img src="assets/images/Doraemon.jpg" class="carousel-img" alt="Doraemon Group">
+                <img src="assets/images/doraemon1.jpg" class="carousel-img" alt="Doraemon Family">
+                <img src="assets/images/2.jpg" class="carousel-img" alt="Doraemon Rain Scene">
+                <img src="assets/images/3.jpg" class="carousel-img" alt="Doraemon Classic">
+            </div>
+
+            <button class="carousel-btn next">&#10095;</button>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="intro">
+        <h3>About This Project</h3>
+        <p>
+            This website is a nostalgic journey inspired by Doraemon, built using
+            HTML, CSS, and JavaScript as a front-end development project.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Doraemon Nostalgia | Made with ❤️</p>
+    </footer>
+    <!-- Background Music -->
+    <audio id="bg-music" loop>
+        <source src="assets/audio/doraemon-bgm.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Music Toggle Button -->
+    <button id="music-btn" class="music-btn" title="Toggle Music">
+        🔇
+    </button>
+
+    <script src="js/music.js"></script>
+
+    <script src="js/carousel.js"></script>
+</body>
+
+</html>

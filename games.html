@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doraemon Nostalgia | Games</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/games.css">
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Doraemon Nostalgia</h1>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="songs.html">Songs</a></li>
+                <li><a href="games.html" class="active">Games</a></li>
+                <li><a href="characters.html">Characters</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== GAMES SECTION ===== -->
+    <section class="games-section">
+        <h2 class="games-title">Doraemon Mini Games</h2>
+        <p class="games-subtitle">
+            Play fun games inspired by Doraemon’s world
+        </p>
+
+        <div class="games-grid">
+
+            <!-- GAME CARD -->
+            <div class="game-card">
+                <h3>🍩 Catch the Dorayaki</h3>
+                <p class="game-desc">
+                    Click the Dorayaki as fast as you can and score points.
+                </p>
+                <button class="play-btn" onclick="startGame()">Play Game</button>
+            </div>
+
+            <!-- FUTURE GAME PLACEHOLDERS -->
+            <div class="game-card disabled">
+                <h3>🧠 Memory Match</h3>
+                <p class="game-desc">Coming Soon</p>
+            </div>
+
+            <div class="game-card disabled">
+                <h3>❓ Nobita Quiz</h3>
+                <p class="game-desc">Coming Soon</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== GAME AREA ===== -->
+    <section class="game-area" id="gameArea">
+        <h3>Catch the Dorayaki 🍩</h3>
+        <p>Score: <span id="score">0</span></p>
+
+        <div id="playGround"></div>
+        <button class="stop-btn" onclick="stopGame()">Stop Game</button>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>© 2026 Doraemon Nostalgia | Made with <span>❤</span></p>
+    </footer>
+
+    <!-- ===== JS ===== -->
+    <script src="js/game.js"></script>
+
+</body>
+
+</html>
